@@ -22,15 +22,14 @@
 1. SSL
 1. Diff between SSLv3 to TLS
 1. TLS1.0 
-35. Which version of TLS used
-36. SSL handshake process with details of each messages exchanged 
-36. Certificates 
-37. Self signed certificates and creation of certificate using openssl 
-38. CA certificates and how to test CA certificate 
-39. Symmetric and asymmetric cryptography 
-40. Certificate revoke. Expiry and other certificate related 
-41. What is cipher ? Explain three main components of ciphers ? 
-42. Difference between different TLS versions 
-43. Packet capture of SSL protocol 
+1. Which version of TLS used
+1. SSL handshake process with details of each messages exchanged 
+1. Certificates 
+1. Self signed certificates and creation of certificate using openssl 
+1. CA certificates and how to test CA certificate 
+1. Symmetric and asymmetric cryptography 
+1. Certificate revoke. Expiry and other certificate related 
+1. What is cipher ? Explain three main components of ciphers ? 
+1. Difference between different TLS versions 
+1. Packet capture of SSL protocol 
 
-45. Complete details about the project and your product 
